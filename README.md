@@ -1,2 +1,1 @@
-# DevNotes
-Site para administrar as suas anotações como programador.
+(Acesse aqui)[https://dev-notes-smoky.vercel.app/]
